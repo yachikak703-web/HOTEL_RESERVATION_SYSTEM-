@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrandStay Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <h2>GrandStay Hotel</h2>
+        <div>
+            <span id="userDisplay">Guest</span>
+            <button id="logoutBtn" onclick="logout()" style="display:none;">Logout</button>
+        </div>
+    </nav>
+
+    <!-- Simple Hotel Banner Strip -->
+    <header class="hotel-banner">
+        <h3>Comfortable Rooms & Easy Online Booking</h3>
+        <p>Book your stay in seconds or manage guest reservations</p>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        
+        <!-- SECTION 1: Email Login & Registration Box -->
+        <div id="authSection" class="card">
+            <h3>Portal Login</h3>
+            <p class="sub-text">Sign in with your email to continue</p>
+            
+            <form id="authForm">
+                <label>Select Role:</label>
+                <select id="roleSelect" required>
+                    <option value="customer">Customer</option>
+                    <option value="admin">Admin</option>
+                </select>
+
+                <label>Email Address:</label>
+                <input type="email" id="emailInput" placeholder="Enter your email" required>
+
+                <label>Password:</label>
+                <input type="password" id="passInput" placeholder="Enter password" required>
+
+                <button type="submit" class="btn">Login / Register</button>
+            </form>
+            <p class="hint">Admin Login: <b>admin@hotel.com</b> | Pass: <b>admin123</b></p>
+        </div>
+
+        <!-- SECTION 2: Customer Dashboard -->
+        <div id="customerSection" class="card wide-card" style="display:none;">
+            <h3>Book a Room</h3>
+            <form id="bookingForm" class="grid-form">
+                <div>
+                    <label>Guest Name:</label>
+                    <input type="text" id="guestName" placeholder="Full Name" required>
+                </div>
+                <div>
+                    <label>Room Type:</label>
+                    <select id="roomType">
+                        <option value="Single Room - ₹1500/night">Single Room - ₹1500/night</option>
+                        <option value="Deluxe Room - ₹2800/night">Deluxe Room - ₹2800/night</option>
+                        <option value="Family Suite - ₹4500/night">Family Suite - ₹4500/night</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Check-In Date:</label>
+                    <input type="date" id="checkIn" required>
+                </div>
+                <div>
+                    <label>Check-Out Date:</label>
+                    <input type="date" id="checkOut" required>
+                </div>
+                <button type="submit" class="btn full-btn">Confirm Booking</button>
+            </form>
+
+            <h4>My Bookings</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Room</th>
+                        <th>Check-In</th>
+                        <th>Check-Out</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="customerTable"></tbody>
+            </table>
+        </div>
+
+        <!-- SECTION 3: Admin Dashboard -->
+        <div id="adminSection" class="card wide-card" style="display:none;">
+            <div class="admin-header">
+                <h3>Admin Panel - Manage Reservations</h3>
+                <button class="action-btn cancel-btn" onclick="clearAllBookings()">Clear All Data</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer Email</th>
+                        <th>Guest Name</th>
+                        <th>Room</th>
+                        <th>Dates</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="adminTable"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

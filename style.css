@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Simple Soft Gradient Page Background */
+body {
+    background: linear-gradient(135deg, #e0f2fe 0%, #f1f5f9 100%);
+    min-height: 100vh;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar button {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    margin-left: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Simple Top Banner with Clean Background Image */
+.hotel-banner {
+    background-image: linear-gradient(rgba(30, 58, 138, 0.7), rgba(30, 58, 138, 0.7)),
+                      url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.hotel-banner h3 {
+    color: white;
+    margin-bottom: 6px;
+}
+
+.hotel-banner p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Main Content Area */
+.main-container {
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+/* White Content Cards */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.wide-card {
+    max-width: 880px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+h3, h4 {
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.sub-text, .hint {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.hint {
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* Inputs and Buttons */
+label {
+    display: block;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #334155;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+}
+
+.grid-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.full-btn {
+    grid-column: span 2;
+}
+
+.btn {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Tables & Status Badges */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f8fafc;
+}
+
+.status-pending { color: #d97706; font-weight: bold; }
+.status-accepted { color: #16a34a; font-weight: bold; }
+.status-cancelled { color: #dc2626; font-weight: bold; }
+
+.action-btn {
+    padding: 4px 8px;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    margin-right: 3px;
+}
+
+.accept-btn { background-color: #16a34a; }
+.cancel-btn { background-color: #dc2626; }
+.delete-btn { background-color: #475569; }
